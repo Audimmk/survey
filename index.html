@@ -1,0 +1,80 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+        <title>
+            Lecturer & Student Survey
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>ISAD L5 ANONYMOUS SURVEY</h1>
+            <label>Select Your Role</label>
+            <select id="roleSelect">
+                <option value="">Choose Role</option>
+                <option value="student">Student</option>
+                <option value="lecturer">Lecturer</option>
+            </select>
+            <form id="surveyForm">
+                <div id="studentQuestions" class="hidden">
+                    <h2>Student Questions</h2>
+                    <label>
+                        How often does the lecturer attend lectures?
+                    </label>
+                    <select>
+                        <option>Always</option>
+                        <option>Sometimes</option>
+                        <option>Rarely</option>
+                    </select>
+                    <label>
+                        How would you describe the lecturer's treatment of students?
+                    </label>
+                    <select>
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Weirdly Unusual</option>
+                        <option>Fair</option>
+                        <option>They should be FIRED</option>
+                    </select>
+                    <label>
+                        What improvements would you like to see?
+                    </label>
+                    <textarea rows="4"></textarea>
+                </div>
+                <div id="lecturerQuestions" class="hidden">
+                    <h2>
+                        Lecturer Questions
+                    </h2>
+                    <label>
+                        How would you describe student attendance?
+                    </label>
+                    <select>
+                        <option>Excellent</option>
+                        <option>Average</option>
+                        <option>Poor</option>
+                    </select>
+                    <label>
+                        How would you describe student behavior?
+                    </label>
+                    <select>
+                        <option>Respectful</option>
+                        <option>Average</option>
+                        <option>Disruptive</option>
+                        <option>They should stop doing DRUGS</option>
+                        </select>
+                        <label>
+                            What should be done to improve lecturer-student relationships?
+                        </label>
+                        <textarea rows="4"></textarea>
+                    
+                </div>
+                <button type="submit">Submit Survey</button>
+            </form>
+            <p id="message"></p>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

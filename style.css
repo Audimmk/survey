@@ -1,0 +1,45 @@
+body{
+    font-family: arial,sans-serif;
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+.container{
+    background:white;
+    padding:30px;
+    width:450px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+h1{
+    text-align:center;
+}
+label{
+    display:block;
+    margin-top:15px;
+}
+select,textarea,button{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+
+}
+button{
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-top:25px;
+}
+button:hover{
+    background:#333;
+}
+.hidden{
+    display:none;
+}
+#message{
+    text-align:center;
+    color:green;
+    margin-top:20px;
+}
